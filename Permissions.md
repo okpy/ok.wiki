@@ -20,9 +20,11 @@ Create/Delete
 # Users
 Index
 * Only admins can see a list of users 
+
 Get
 * Students can see themselves
 * Admins can see anyone they want
+
 Create/Delete
 * Students can't delete themselves (???). Creating an account needs to be possible.
 * Admins can create accounts
