@@ -1,5 +1,5 @@
-## Submissions
-# Index
+# Submissions
+### Index
 * Students can see all of their submissions
 * Admins can see all submissions
 # Get
@@ -9,16 +9,16 @@
 * Students can create a submission for themselves
 * Admins -- Not sure....
 
-## Assignments
-# Index
+# Assignments
+### Index
 * Students and admins can see all assignments
 # Get
 * Students and admins can see details of all assignments
 Create/Delete
 * Only admins can create assignments
 
-## Users
-# Index
+# Users
+### Index
 * Only admins can see a list of users
 # Get
 * Students can see themselves
