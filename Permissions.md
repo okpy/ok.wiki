@@ -18,9 +18,9 @@ Create/Delete
 * Only admins can create assignments
 
 # Users
-### Index
-* Only admins can see a list of users
-# Get
+Index
+* Only admins can see a list of users 
+Get
 * Students can see themselves
 * Admins can see anyone they want
 Create/Delete
