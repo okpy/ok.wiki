@@ -9,7 +9,7 @@
 
 ### Create
 * Students can create a submission for themselves
-* Admins -- Not sure....
+* Admins: Not sure....
 
 # Assignments
 ### Index
