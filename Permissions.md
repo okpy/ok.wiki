@@ -51,25 +51,20 @@ Permission to **Read** includes indexing records and viewing the details of reco
 ### Read
 * Courses can be viewed publicly without authentication.
 
-### Get
-* Details of a course can be viewed publicly without authentication.
-
 ### Create/Delete
-* Admins can create courses
+* Admins can create/delete courses
 
-### Edit
+### Update
+* Staff can update the contents of a course.
+
 
 ## Users
 
-### Index
+### Read
+* Users can see themselves
 * Staff can see the enrolled students for their courses.
-* Students and staff can see 
 * Admins can see all users.
 
-### Get
-* Users can see themselves
-* Admins can see anyone they want
-
-### Create/Delete
-* Students can't delete themselves (???). Creating an account needs to be possible.
-* Admins can create accounts
+### Create
+* Logging into the system for the first time creates a user
+* Admins can create users
