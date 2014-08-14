@@ -1,32 +1,73 @@
-# Submissions
-### Index
-* Students can see all of their submissions
-* Admins can see all submissions
+# Overview
 
-### Get
-* Students can see their submissions
-* Admins can get any submission
+**Students** are users that are enrolled in a course. Students create **submissions**, each of which is for a particular **assignment**, which is part of a **course**.  Students have access to their submissions.
+
+**Staff** are users that staff a course. Staff have full access to all submissions in their courses. 
+
+**Admins** are users that have full access to all content.
+
+Users also have submissions that have been shared with them (e.g., partners, deputies). **Deputies** for a particular assignment in a particular course offering are students that are authorized to receive shared submissions.
+
+It is possible for a user to be:
+
+* enrolled in multiple course offerings [including different offerings of the same course], 
+* staff for multiple course offerings
+* enrolled as a student in one course and serve as a staff member in another course
+
+# Model Permissions
+
+The lists below are permissions granted to classes of users (all users, students, staff, admins). Any permission not explicitly granted below should not be allowed in the system. 
+
+Permission to **Read** includes indexing records and viewing the details of records.
+
+## Submissions
+
+### Read
+* Users can see all of their submissions.
+* Users can see all of the submissions that have been shared with them.
+* Staff can see all submissions for a course that they staff.
+* Admins can see all submissions.
 
 ### Create
-* Students can create a submission for themselves
-* Admins: Not sure....
+* Students can create submissions, and they are always creators of those submissions
 
-# Assignments
-### Index
-* Students and admins can see all assignments
+### Update/Delete
+* Submissions cannot be edited or deleted through an API.
+
+## Assignments
+
+### Read
+* The assignments for a course can be read publicly without authentication.
+
+### Create
+* Staff can create assignments, either from scratch or by duplicating an existing assignment and giving it a new name.
+
+### Update/Delete
+* Staff can update or delete assignments *only if there are no submissions*.
+
+
+## Courses
+
+### Read
+* Courses can be viewed publicly without authentication.
 
 ### Get
-* Students and admins can see details of all assignments
+* Details of a course can be viewed publicly without authentication.
 
 ### Create/Delete
-* Only admins can create assignments
+* Admins can create courses
 
-# Users
+### Edit
+
+## Users
+
 ### Index
-* Only admins can see a list of users 
+* Staff can see the enrolled students for their courses.
+* Students and staff can see 
+* Admins can see all users.
 
 ### Get
-* Students can see themselves
+* Users can see themselves
 * Admins can see anyone they want
 
 ### Create/Delete
