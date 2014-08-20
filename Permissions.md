@@ -73,21 +73,21 @@ Permission to **Read** includes indexing records and viewing the details of reco
 <table>
 <tr>
   <td>Model</td>
-  <td>GET</td>
+  <td>GET/INDEX</td>
   <td>POST</td>
   <td>PUT (update)</td>
   <td>DELETE</td>
 </tr>
 <tr>
   <td>Submissions</td>
-  <td>Students (own, shared), Staff (all course), Admin (all)</td>
+  <td>Students (GET own, INDEX shared), Staff (INDEX course), Admin (INDEX all)</td>
   <td>Students (they are creators)</td>
   <td>N/A</td>
   <td>N/A</td>
 </tr>
 <tr>
   <td>Assignments</td>
-  <td>Public</td>
+  <td>Students, Staff, Admin</td>
   <td>Staff (from scratch or duplicate+new name)</td>
   <td>Staff (if no submissions)</td>
   <td>Staff (if no submissions)</td>
@@ -101,7 +101,7 @@ Permission to **Read** includes indexing records and viewing the details of reco
 </tr>
 <tr>  
   <td>Users</td>
-  <td>Students (self), Staff (course), Admin (all)</td>
+  <td>Students (GET), Staff (INDEX course), Admin (INDEX all)</td>
   <td>Students (logging in for first time), Admin</td>
   <td>Students can update profile?</td>
   <td>N/A (but what about students that drop?)</td>
