@@ -68,3 +68,42 @@ Permission to **Read** includes indexing records and viewing the details of reco
 ### Create
 * Logging into the system for the first time creates a user
 * Admins can create users
+
+# Table
+<table>
+<tr>
+  <td>Model</td>
+  <td>GET</td>
+  <td>POST</td>
+  <td>PUT (update)</td>
+  <td>DELETE</td>
+</tr>
+<tr>
+  <td>Submissions</td>
+  <td>Students (own, shared), Staff (all course), Admin (all)</td>
+  <td>Students (they are creators)</td>
+  <td>N/A</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>Assignments</td>
+  <td>Public</td>
+  <td>Staff (from scratch or duplicate+new name)</td>
+  <td>Staff (if no submissions)</td>
+  <td>Staff (if no submissions)</td>
+</tr>
+<tr>  
+  <td>Courses</td>
+  <td>Public (without auth)</td>
+  <td>Admin</td>
+  <td>Staff (content of course)</td>
+  <td>Admin</td>
+</tr>
+<tr>  
+  <td>Users</td>
+  <td>Students (self), Staff (course), Admin (all)</td>
+  <td>Students (logging in for first time), Admin</td>
+  <td>Students can update profile?</td>
+  <td>N/A (but what about students that drop?)</td>
+</tr>
+</table>
