@@ -44,6 +44,7 @@ Permission to **Read** includes indexing records and viewing the details of reco
 
 ### Update/Delete
 * Staff can update or delete assignments *only if there are no submissions*.
+(**What happens if a students submits an assignment, but the staff realizes that there is a bug in the assignment after the fact?**)
 
 
 ## Courses
