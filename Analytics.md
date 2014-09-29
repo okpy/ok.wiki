@@ -33,8 +33,33 @@ Next, choose the parameters of your query, which can be found in `api.py` in eac
               'format': 'json',
               'fields': json.dumps(FIELDS),
               'page': 1,
-              'stats': "true",
               'num_page': 100 }
 
 Pagination is required or the server will run out of memory. Please only request 1000 at a time, using the `num_page` parameter. **You must request pages in order, or you will not get the data you want.** Pagination is implemeneted through memcache, a temporary time-limited data store. In order to query for page `n`, you must have already requested page `n-1`.
+
+In addition, you can specify additional constraints to specify your query.
+
+    params.update({'submitter': 'denero@berkeley.edu'})
+
+Finally, you can make a query:
+
+    data = requests.get(ENDPOINT, params=params).json()['data']
+
+The response will have `data`, `message`, and `status`. If `status` is not 200, then `message` will tell you the error that has occurred. (Internal server error as a message means that you should file a bug.)
+
+For example, the response that comes back for https://ok-server.appspot.com/api/v1/user/denero@berkeley.edu is
+
+    {
+    "data": {
+        "courses": [], 
+        "email": "denero@berkeley.edu", 
+        "first_name": null, 
+        "id": "denero@berkeley.edu", 
+        "last_name": null, 
+        "login": null, 
+        "role": "admin"
+    }, 
+    "message": "", 
+    "status": 200
+    }
 
