@@ -27,3 +27,5 @@ Once you've made the queues, you're basically done! Now, you just need to assign
 Thankfully, the system will do this for you. All you need to do is do a `GET` request to the url `/assignment/<id>/assign`. This will kick off a task queue process which will loop through all the submissions for that assignment, and assign them one at a time to the work queues.
 
 Note that this is done randomly, with no real order. It simply tries to distribute the work as evenly as possible. 
+
+(Eventually, this will all be automated through the front-end).
