@@ -15,3 +15,5 @@ Requirements:
 - Staff can change which submission is final through a front-end page, at any time
 
 - It is possible to figure out which final submissions have not yet been manually graded and add them to grading queues
+
+- There should be a front-end staff interface for grading. (This should be a long term goal.)
