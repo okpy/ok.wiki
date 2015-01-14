@@ -4,7 +4,6 @@ User
 - id (Key): Unique number
 - name: A name object as defined in the Google API (https://developers.google.com/+/api/latest/people#name)
 - emails: Emails that belong to the user.
-(TODO Do we need to cache courses/roles here?)
 
 Assignment
 ----------
@@ -27,9 +26,14 @@ Course
 - institution: A string that represents the institution that this course is a part of.
 - offering: String that describes the offering of the course (e.g. “Spring 2015”)
 - instructors: The creator/owners of this course
-- staff: Users that have "Staff" permissions for the course
-- students: Users that have "Student" permissions for the course
-- active: whether the course is currently active (only the Primary Instructor can deactivate a course)
+- active: whether the course is currently active (only instructors can deactivate a course)
+
+Enrollment
+----------
+- course: Course.name
+- user: User.id
+- role: string in {instructor, staff, student}
+- identifier: string (e.g., login)
 
 Backup
 ------
