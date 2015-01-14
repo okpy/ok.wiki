@@ -4,6 +4,7 @@ User
 - id (Key): Unique number
 - name: A name object as defined in the Google API (https://developers.google.com/+/api/latest/people#name)
 - emails: Emails that belong to the user.
+(TODO Do we need to cache courses/roles here?)
 
 Assignment
 ----------
