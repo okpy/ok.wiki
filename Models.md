@@ -1,17 +1,19 @@
+Each model is described by its mutable fields. In addition, non-integer keys are described as "key"
+
 User
 ----
-
-- id (Key): Unique number
-- name: A name object as defined in the Google API (https://developers.google.com/+/api/latest/people#name)
 - emails: Emails that belong to the user.
+- name: A name object as defined in the Google API (https://developers.google.com/+/api/latest/people#name)
+
 
 Assignment
 ----------
 
-- name (Key): Unique string; known by the client (e.g., "cal/61A/fa14/proj1")
+- key: Unique string; used by the client for submission (e.g., "cal/cs61A/fa14/proj1")
 - display_name: The name that will be displayed to users
 - points: The number of points that this assignment is worth.
 - templates: The file templates distributed for this assignment.
+- creator: a User.id
 - course: A Course.Name that maps this assignment to a Course in the Courses table.
 - max_group_size: the maximum size of a group for this assignment
 - due_date: The due date that will be displayed on the OK frontend and shown to students.
@@ -20,8 +22,7 @@ Assignment
 
 Course
 ------
-
-- name (Key): Unique string (e.g., "cal/61A/fa14")
+- key: Unique string (e.g., "cal/cs61A/fa14")
 - display_name: The name that will be displayed to users
 - institution: A string that represents the institution that this course is a part of.
 - offering: String that describes the offering of the course (e.g. “Spring 2015”)
@@ -38,7 +39,6 @@ Enrollment
 Backup
 ------
 Raw data dump received from an authenticated client.
-- id (key): a unique number
 - submitter: A User.id
 - assignment: An Assignment.name
 - sent: Client timestamp
@@ -49,7 +49,7 @@ Raw data dump received from an authenticated client.
 Submissions
 -----------
 Any backup sent with the --submit flag.
-- id (key): Backup.id
+- key: Backup.id
 (TODO Cache scores here?)
 
 FinalSubmission
