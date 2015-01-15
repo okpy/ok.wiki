@@ -90,6 +90,10 @@ Group
 - active: Users in a particular order (Partner 1, Partner 2, etc).
 - pending: Users who have received an invitation
 
+Notification
+------------
+- user: The user to whom to display the notification
+- message: The message to display
 
 TODO Reformat the rest...
 
@@ -104,9 +108,6 @@ Current_version: The current version in use for this course.
 base_url: The base_url where this resource lies
 Course: A CourseKey for the course that is using this version
 
-
-Notification Model: Represents a Notification that needs to be sent out
-Message: The message that the notification will display.
 URL: The URL that this notification will take the user to once clicked.
 Users: The users that have not yet received this notification. Once the length of this list is 0, then this notification gets deleted.
 
