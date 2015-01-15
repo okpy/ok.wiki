@@ -92,7 +92,9 @@ Group
 
 Notification
 ------------
-- user: The user to whom to display the notification
+Represents a Notification that needs to be sent out
+- url: The URL that this notification will take the user to once clicked
+- users: The users who have not yet received this notification. Once the length of this list is 0, then this notification is deleted.
 - message: The message to display
 
 TODO Reformat the rest...
