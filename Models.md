@@ -97,29 +97,51 @@ Represents a Notification that needs to be sent out
 - users: The users who have not yet received this notification. Once the length of this list is 0, then this notification is deleted.
 - message: The message to display
 
-TODO Reformat the rest...
+Message
+-------
+Represents a message given to us from the ok client. It is a dictionary of key-value pairs.
+- contents: the value of each message
+- kind: the key of each message
 
-Message Model: This represents a message given to us from the Client. It is a dictionary of key-value pairs.
-contents: the value of each message
-kind: the key of the message
+Version
+-------
+A version of the client side resources for auto-updating.
+- name: The name of the client (e.g. 'ok', 'git')
+- versions: All past versions that have been used
+- current_version: the current version in use for this course
+- base_url: the base_url where this resource lies
+- course: the course that this version is for.
 
-Version Model: A version of the client side resources used for auto-updating
-Name: The name of the client (e.g. ‘ok’)
-Versions: All past versions that have been used
-Current_version: The current version in use for this course.
-base_url: The base_url where this resource lies
-Course: A CourseKey for the course that is using this version
 
-URL: The URL that this notification will take the user to once clicked.
-Users: The users that have not yet received this notification. Once the length of this list is 0, then this notification gets deleted.
+AuditLog
+--------
+A log for all group addition/deletions in case of cheating.
+- created: When this event happened
+- event_type: The type of event that happened
+- user: The person whose credentials the event happened under
+- description: A description of the event
+- obj: The object that was changed by the event.
 
-AuditLog Model: (UNCHANGED)
-created
-event_type
-user
-description
-obj
+Queue
+-----
+A Queue for a staff to do composition scoring.
+- assignment: The Assignment that the queue is for
+- assigned_staff: The staff member that is assigned to this queue
 
-Queue Model: (UNCHANGED)
-assignment
-assigned_staff
+
+Analytics
+---------
+Describes a job that has not finished running yet.
+- job_type: The type of job that will be run. These will be defined in an extensible analytics framework.
+- assignments: list of assignments that this job is run on.
+- active: A computed boolean that will be "false" when this job is done running.
+- state: A dictionary of state variables that this job can use
+- next_run: The time of the next run of this job
+
+AnalyticsResult
+---------------
+The result of an Analytics job. It is up to the Analytics Job to use this interface.
+- state: A dictionary of state variables that is the result of a job.
+- Course: the course that this is for
+- AssignmentID: The assignment that this is for
+- job_type: The type of job that this is the result of
