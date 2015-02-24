@@ -19,7 +19,7 @@ Services perform HTTP requests to the API to get data. Controllers use the servi
 Angular UI-Router. This is how we link to other "pages" in the front-end. The pages are created in the base .js file for the app (ex `server/static/js/student.js`). A link between view in an Angular app should use `ui-sref` to link to another page. 
 
 ### Admin
-The Admin interface is based off [AdminLTE](http://almsaeedstudio.com/AdminLTE/) - For CSS/Component see the AdminLTE documentation/example. 
+The Admin interface is based off [AdminLTE](http://almsaeedstudio.com/AdminLTE/) - For CSS/Components see the AdminLTE documentation/example. 
 
 ### Error Tracking
 Sentry reports front-end JS errors
