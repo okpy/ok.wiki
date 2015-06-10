@@ -12,11 +12,13 @@ There are three files that you will need to know about for most ok feature devel
 
 - api.py: These describe the API that allow someone from the outside world to interact with our models. Many of these methods have the flavor of "Make sure this user has the right permission to do this action and then call the corresponding method on the model"
 
-- urls.py: Now that we have an API, we need to make a URL point to each API. The 
+- urls.py: Now that we have an API, we need to provide a way for people to get to it. This is what a URL does. The @app.route decorators match an API to the corresponding method. The register_api calls at the end are a formulaic way to make an API out of a class in the api.py file.
 
 ## Frontend
 
 TODO
+
+# Life of an API call
 
 # Final Steps
 
