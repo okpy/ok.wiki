@@ -19,10 +19,13 @@ There are three files that you will need to know about for most ok feature devel
 There are three (important) parts to the front-end:
 
 - Angular.JS: This is our template-rendering engine. Essentially, it defines a set of Controllers, each of which binds methods and variables to a "scope", or an isolated environment. Each of these isolated environments then allows basic program logic to facilitate template rendering. See this [AngularJS tutorial page](https://docs.angularjs.org/tutorial/step_02) for how this works.
+	- Controllers : located under /static/js/[type]/controllers.js
+	- URLs : located under /static/js/[type].js
 
 - HTML Files: HTML files are split into two groups -- (1) templates, and (2) partials. "Templates" are run-of-the-mill HTML files you see in every Flask application. Quite simply, they're layout skeletons contained in `server/app/templates`. "Partials" are bits and pieces of layouts that can be summoned dynamically, using AJAX calls. These can be found in `server/static/partials`.
+	- Statics : This is largely uninteresting. Basically, the directory structure of the `server/static` folder, is what you get under `example.com/static/`.
 
-- Statics : This is largely uninteresting. Basically, the directory structure of the `server/static` folder, is what you get under `example.com/static/`.
+- API Calls : All API calls are made in the aforementioned controllers. To setup a new API call, register a method with one of the objects under /static/js/common/services.js. All methods are static and will correspond to a method specified in api.py.
 
 # Removing a Member for a Group
 
