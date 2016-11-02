@@ -3,11 +3,11 @@ This document will cover the process of self hosting OK. If you are planning to 
 The hosted version of OK is running Google Container Engine/Kuberentes. If you want to follow that route, instructions are provided in the `kubernetes` folder.
 
 What you will need: 
+- A Linux Server to deploy the OK Server 
 - A Google Developer Project Key. You can create one with the [google developer's console](https://console.developers.google.com)
    - See the instructions here: https://support.google.com/cloud/answer/6158849?hl=en
 - [Autograding] A server capable of running [Docker](https://docker.com)
 - (Optional but recommended) A hosted MySQL database (like Google Cloud MySQL or AWS RDS) 
-- A Linux Server to deploy the OK Server 
 
 Configuration: 
 - Get you Google ID and Google Secret ready 
