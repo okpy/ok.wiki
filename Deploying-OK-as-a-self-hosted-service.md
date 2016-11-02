@@ -14,8 +14,7 @@ Configuration:
 - Database URL or use MySQL 
 
 On Heroku: 
-Configure the environment variables 
-`heroku push`
+Configure the environment variables & run `heroku push`
 
 Steps to deploy on your own machine: 
 - Install Python35 and Git 
