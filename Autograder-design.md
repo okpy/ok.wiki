@@ -1,3 +1,6 @@
+This page is out of date. The OK Autograder is now a standalone API.
+
+
 The autograder is going to use Google App Engine's [pull queues](https://developers.google.com/appengine/docs/python/taskqueue/overview-pull) to manage queueing of autograder jobs.
 I'm not sure how easy it would be to move away from GAE; is there a task queue out there which allows you to do this kind of "leasing" that GAE has?
 
